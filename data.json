@@ -22,14 +22,14 @@
       "items": [
         {
           "id": "item-fpw5ic",
-          "name": "Landing Page",
+          "name": "Smart Homepage",
           "status": "prog",
           "desc": "",
-          "eta": "2026-10-19",
+          "eta": "2027-02-10",
           "children": []
         }
       ],
-      "eta": "2026-10-19",
+      "eta": "2027-02-10",
       "status": "prog"
     },
     {
@@ -175,12 +175,12 @@
       "purpose": "Home for all GTM content. Upload fiels, share, and understand what is behind it",
       "stakeholders": "JR, Alex Statie",
       "audience": "Testings with FINS, to be released to all GTM Teams",
-      "eta": "2027-04-30",
+      "eta": "2027-02-10",
       "items": [
         {
           "id": "item-z2wcoi",
           "name": "Content Library",
-          "status": "prog",
+          "status": "live",
           "desc": "Upload and classify documents and links; gate what is uploaded so we have meanigful content",
           "eta": "",
           "children": []
@@ -188,7 +188,7 @@
         {
           "id": "item-582w7b",
           "name": "Spaces",
-          "status": "prog",
+          "status": "live",
           "desc": "Curated hub pages built with easy to use visual editor; public or restricted.",
           "eta": "",
           "children": []
@@ -204,9 +204,9 @@
         {
           "id": "item-1t460l",
           "name": "Use Case Explorer",
-          "status": "backlog",
+          "status": "prog",
           "desc": "Migrate the Use Case data coming from the field and map it to the existing content we have in Content Hub",
-          "eta": "",
+          "eta": "2027-02-10",
           "children": []
         }
       ],
@@ -221,7 +221,7 @@
       "audience": "All GTM app users",
       "eta": "",
       "items": [],
-      "status": "backlog"
+      "status": "plan"
     },
     {
       "id": "ai-agent",
@@ -437,7 +437,7 @@
         {
           "id": "item-rxb40j",
           "name": "Knowledge",
-          "status": "live",
+          "status": "prog",
           "desc": "Content generator based on all data uploaded in Arena. First phase to focus on Content Hub, then implement and abstract solution to works on top the entire Arena app and data",
           "eta": "",
           "children": [
@@ -452,7 +452,7 @@
             {
               "id": "item-0r6pi7",
               "name": "Content Generation",
-              "status": "live",
+              "status": "prog",
               "desc": "Generate emails, battle cards, and narratives. Sync with what is already used in Arena for accounts.",
               "eta": "",
               "children": []
@@ -477,7 +477,7 @@
         }
       ],
       "eta": "",
-      "status": "live"
+      "status": "prog"
     },
     {
       "id": "admin",
