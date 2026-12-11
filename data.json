@@ -32,7 +32,7 @@
           "id": "item-fpw5ic",
           "name": "Smart Homepage",
           "status": "prog",
-          "desc": "",
+          "desc": "Role aware homeepage for all Arena roles, with actionable ",
           "eta": "2027-02-10",
           "children": []
         }
@@ -192,6 +192,14 @@
               "desc": "The 360-degree single-account workspace: pick any customer and get everything the account team (AE, CSM, TAM, SE, PS/FDE) needs in one place. A persistent header shows ARR, geography, at-risk status, key-account tags, the assigned team, and a renewal countdown with the ARR at stake; tabs then organize the depth — Account Summary (health and key metrics at a glance), Account Data (open pipeline, TCV, product utilization, recent activity, support cases), Account Plan (strategy, interactive org charts, success plans, risk management), Consumption Plan (usage versus targets), Know Your Customer (firmographic and strategic research), and Self-Service reporting.",
               "children": [],
               "eta": "2027-01-31"
+            },
+            {
+              "id": "item-nkhawk",
+              "name": "Account File Repository",
+              "status": "prog",
+              "desc": "",
+              "eta": "2027-01-31",
+              "children": []
             }
           ],
           "eta": ""
@@ -269,14 +277,6 @@
           "status": "live",
           "desc": "A centralized section for AI-powered capabilities across the platform",
           "children": [
-            {
-              "id": "item-54dvyw",
-              "name": "Conversational Agent on SF Data",
-              "status": "dropped",
-              "desc": "A conversational Salesforce agent that allows users to query data and perform a limited set of approved updates using their own logged-in credentials.",
-              "eta": "",
-              "children": []
-            },
             {
               "id": "item-mnww51",
               "name": "Conversational Agent on App Data",
@@ -436,14 +436,6 @@
                   "status": "plan",
                   "desc": "",
                   "eta": "2026-10-19",
-                  "children": []
-                },
-                {
-                  "id": "item-l3us9v",
-                  "name": "Conversational Agent",
-                  "status": "dropped",
-                  "desc": "",
-                  "eta": "",
                   "children": []
                 },
                 {
