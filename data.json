@@ -135,6 +135,14 @@
               "desc": "Snapshot-to-snapshot or snapshot to live comparison explaining forecast or pipeline movement: waterfall charts of net change decomposed into categories deals between any two snapshot dates, clickable down to the specific deals behind each bar, in either bucket-based or deal-movement views.",
               "children": [],
               "eta": ""
+            },
+            {
+              "id": "item-fccp1c",
+              "name": "Pulse",
+              "status": "backlog",
+              "desc": "Predictive forecast analytics module that leverages AI and historic data to predict where a quarter will land.",
+              "eta": "",
+              "children": []
             }
           ],
           "eta": ""
