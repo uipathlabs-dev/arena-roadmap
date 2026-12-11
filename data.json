@@ -41,6 +41,17 @@
       "status": "live"
     },
     {
+      "id": "section-cacz9t",
+      "name": "Action Center",
+      "tag": null,
+      "status": "live",
+      "purpose": "A unified work-list combining every task a user owes — commitments captured in account plans alongside system-generated, trigger-driven tasks fired by changes on opportunities and accounts (e.g., risk signals, stale data, or required follow-ups). Each item carries its source, due date, and status, so open and overdue work is tracked in one place instead of scattered across plans and records. It's the action layer of the app: insights and plans become concrete to-dos.",
+      "stakeholders": "",
+      "audience": "",
+      "eta": "",
+      "items": []
+    },
+    {
       "id": "revenue",
       "name": "Revenue Hub",
       "tag": null,
@@ -629,24 +640,10 @@
           "children": []
         },
         {
-          "id": "bl-actions",
-          "name": "My Actions & Alerts",
-          "status": "backlog",
-          "desc": "A unified work-list combining every task a user owes — commitments captured in account plans alongside system-generated, trigger-driven tasks fired by changes on opportunities and accounts (e.g., risk signals, stale data, or required follow-ups). Each item carries its source, due date, and status, so open and overdue work is tracked in one place instead of scattered across plans and records. It's the action layer of the app: insights and plans become concrete to-dos.",
-          "children": []
-        },
-        {
           "id": "bl-swat",
           "name": "SWAT",
           "status": "backlog",
           "desc": "Deal-rescue task forces — workstreams, risks, tasks, AI digests.",
-          "children": []
-        },
-        {
-          "id": "bl-mcp",
-          "name": "External MCP Connector",
-          "status": "backlog",
-          "desc": "Expose capabilities to external AI clients; gated on data-egress policy.",
           "children": []
         },
         {
