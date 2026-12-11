@@ -272,7 +272,7 @@
             {
               "id": "item-54dvyw",
               "name": "Conversational Agent on SF Data",
-              "status": "backlog",
+              "status": "dropped",
               "desc": "A conversational Salesforce agent that allows users to query data and perform a limited set of approved updates using their own logged-in credentials.",
               "eta": "",
               "children": []
@@ -280,17 +280,17 @@
             {
               "id": "item-mnww51",
               "name": "Conversational Agent on App Data",
-              "status": "backlog",
+              "status": "prog",
               "desc": "A conversational Salesforce agent that allows users to query data and perform a limited set of approved updates using their own logged-in credentials.",
-              "eta": "",
+              "eta": "2027-01-31",
               "children": []
             },
             {
               "id": "item-8p8awn",
               "name": "Themes",
-              "status": "prog",
+              "status": "backlog",
               "desc": "A Themes module that analyzes customer interactions across emails and call recordings, identifies recurring topics, concerns, and opportunities, and groups them into actionable themes. Each theme is linked to the relevant accounts, opportunities, and territories, enabling leaders to understand customer sentiment, emerging trends, and common blockers across their organization.",
-              "eta": "2026-10-19",
+              "eta": "",
               "children": []
             },
             {
@@ -322,23 +322,23 @@
               "name": "Account Insights",
               "status": "prog",
               "desc": "Generates account-level insights across Account Plan, Know Your Customer, Consumption Plan, and Account Data by combining information captured within the platform, Salesforce records, and recent customer activity from emails, meetings, and call recordings. It summarizes account health, engagement, product adoption, pipeline, risks, and stakeholder coverage, then recommends the next best action for each role on the account team.",
-              "eta": "2026-12-15",
+              "eta": "2027-01-31",
               "children": []
             },
             {
               "id": "item-i6tcmn",
               "name": "Read-Only MCP",
-              "status": "backlog",
+              "status": "prog",
               "desc": "",
-              "eta": "",
+              "eta": "2027-01-31",
               "children": []
             },
             {
               "id": "item-jjno9l",
               "name": "Write MCP",
-              "status": "backlog",
+              "status": "prog",
               "desc": "",
-              "eta": "",
+              "eta": "0007-01-31",
               "children": []
             }
           ],
@@ -378,15 +378,15 @@
             {
               "id": "item-i79wvf",
               "name": "Exchange",
-              "status": "prog",
+              "status": "live",
               "desc": "Email and calendar intelligence. We pull message and meeting activity from mapped mailboxes to build account activity and opportunity timelines (who's been meeting and emailing whom).",
-              "eta": "2026-10-19",
+              "eta": "",
               "children": []
             },
             {
               "id": "item-7xdcxj",
               "name": "Tribble",
-              "status": "prog",
+              "status": "live",
               "desc": "Tribble powers the app's AI capabilities, working in context, surfaced through the in-app assistant to answer questions, generate insights and perform updates",
               "eta": "2026-10-19",
               "children": []
@@ -441,7 +441,7 @@
                 {
                   "id": "item-l3us9v",
                   "name": "Conversational Agent",
-                  "status": "backlog",
+                  "status": "dropped",
                   "desc": "",
                   "eta": "",
                   "children": []
