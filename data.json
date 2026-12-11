@@ -211,6 +211,14 @@
               "desc": "",
               "eta": "2027-01-31",
               "children": []
+            },
+            {
+              "id": "item-lw5pj1",
+              "name": "TAM content in Account",
+              "status": "prog",
+              "desc": "",
+              "eta": "2027-01-31",
+              "children": []
             }
           ],
           "eta": ""
@@ -231,9 +239,9 @@
         {
           "id": "item-z2wcoi",
           "name": "Content Library",
-          "status": "live",
+          "status": "prog",
           "desc": "Upload and classify documents and links; gate what is uploaded so we have meanigful content",
-          "eta": "",
+          "eta": "2027-02-10",
           "children": []
         },
         {
@@ -247,7 +255,7 @@
         {
           "id": "item-s89nfy",
           "name": "AI Search",
-          "status": "prog",
+          "status": "live",
           "desc": "Keyword + semantic search across all content and spaces.",
           "eta": "",
           "children": []
@@ -658,13 +666,6 @@
           "name": "UiPath Labs integration",
           "status": "backlog",
           "desc": "Bring the features that we have in UiPath Labs, including demos, sandboxes, workshops",
-          "children": []
-        },
-        {
-          "id": "item-op28rc",
-          "name": "Use Case Explorer",
-          "status": "backlog",
-          "desc": "Migrate the Use Case data coming from the field and map it to the existing content we have in Content Hub",
           "children": []
         }
       ],
