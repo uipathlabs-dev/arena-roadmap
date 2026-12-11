@@ -21,6 +21,14 @@
       "audience": "All app users",
       "items": [
         {
+          "id": "item-gbnqq7",
+          "name": "Sales MVP",
+          "status": "live",
+          "desc": "LaunchPad enabled for seller with minimul data regarding forecast, pipeline and high priority tasks.",
+          "eta": "",
+          "children": []
+        },
+        {
           "id": "item-fpw5ic",
           "name": "Smart Homepage",
           "status": "prog",
